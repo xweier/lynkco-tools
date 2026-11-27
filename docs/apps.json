@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "id": "xbrowser",
+      "name": "X浏览器",
+      "packageName": "com.mmbox.xbrowser",
+      "versionName": "5.6.4",
+      "versionCode": 1092,
+      "apk": "https://www.xbext.com/download/xbrowser-release.apk",
+      "desc": "默认自带浏览器"
+    }
+  ]
+}

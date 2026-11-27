@@ -1,0 +1,11 @@
+{
+  "versionName": "1.2.0",
+  "versionCode": 12,
+  "apk": "https://gh-proxy.com/https://github.com/xweier/lynkco-tools/releases/download/v1.2.0/lynkco-tools-1.2.0.apk",
+  "apkFallback": [
+    "https://ghfast.top/https://github.com/xweier/lynkco-tools/releases/download/v1.2.0/lynkco-tools-1.2.0.apk",
+    "https://ghproxy.net/https://github.com/xweier/lynkco-tools/releases/download/v1.2.0/lynkco-tools-1.2.0.apk",
+    "https://github.com/xweier/lynkco-tools/releases/download/v1.2.0/lynkco-tools-1.2.0.apk"
+  ],
+  "whatsNew": "1.2.0：应用改名「领克车机工具箱」；新增深浅双配色图标与配色开关；屏蔽 753 积木 OTA 条目。"
+}

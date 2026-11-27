@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 领克车机工具箱自适应图标（固定浅色版）：浅底板 + 墨色工具箱 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_bg_light" />
+    <foreground android:drawable="@drawable/ic_launcher_fg_light" />
+</adaptive-icon>

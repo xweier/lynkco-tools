@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  领克车机工具箱启动图标前景（浅色主题版）：深墨色工具箱 + 深青色下载箭头。
+  视口 108，主体收在自适应安全区内（x 20~88，y 26~86）。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 提手（无填充描边，圆角） -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF1B2430"
+        android:strokeWidth="7"
+        android:pathData="M38,46 L38,38 C38,30 44,28 54,28 C64,28 70,30 70,38 L70,46" />
+
+    <!-- 箱体 -->
+    <path
+        android:fillColor="#FF1B2430"
+        android:pathData="M28,46 h52 a8,8 0 0 1 8,8 v24 a8,8 0 0 1 -8,8 h-52 a8,8 0 0 1 -8,-8 v-24 a8,8 0 0 1 8,-8 z" />
+
+    <!-- 下载箭头：竖杆 -->
+    <path
+        android:fillColor="#FF12A594"
+        android:pathData="M51,32 h6 v28 h-6 z" />
+
+    <!-- 下载箭头：三角 -->
+    <path
+        android:fillColor="#FF12A594"
+        android:pathData="M44,58 L54,74 L64,58 z" />
+</vector>
